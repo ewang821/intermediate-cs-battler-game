@@ -23,6 +23,7 @@ public class CharacterDex {
                                            
                                                      
             },
+            //Princess Peppa --- Emma W
             new String[] {
                     "                %           ",                                                      
                     "              /%%           ",                                                                                                                       
@@ -37,8 +38,10 @@ public class CharacterDex {
                     "    \\  /   /    \\   \\ /     ",                
                     "     \\_/___/____\\___\\/    "
 
+                    
 
-            }, // pumpkin
+
+            }, // pumpkin --- Emma W
 
             new String[] {
                     "     \\)/",
@@ -62,14 +65,14 @@ public class CharacterDex {
 
 
             // TODO: uncomment the next lines when Sprite is implemented...
-            // Sprite sprite = new Sprite(ALL_SPRITES[i]);
-            // character.setSprite(new Sprite(ALL_SPRITES[i]));
-            // System.out.println(character.getSprite());
+            Sprite sprite = new Sprite(ALL_SPRITES[i]);
+            character.setSprite(new Sprite(ALL_SPRITES[i]));
+            System.out.println(character.getSprite());
 
             // and delete this when Sprite is implemented
-            for (String line : ALL_SPRITES[i]) {
-                System.out.println(line);
-            }
+            // for (String line : ALL_SPRITES[i]) {
+            //     System.out.println(line);
+            // }
 
         }
     }
